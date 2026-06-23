@@ -56,8 +56,6 @@ const TaskSchema = new mongoose.Schema(
   }
 );
 
-// NO middleware here - removed completely
-module.exports = mongoose.model('Task', TaskSchema);
-TaskSchema.index({ projectId: 1 });
+
 
 module.exports = mongoose.model('Task', TaskSchema);
